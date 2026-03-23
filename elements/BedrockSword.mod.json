@@ -1,0 +1,32 @@
+{
+  "_fv": 39,
+  "_type": "tool",
+  "definition": {
+    "renderType": 0,
+    "texture": "diamond-sword-original",
+    "customModelName": "Normal",
+    "name": "Bedrock Sword",
+    "specialInfo": [
+      "It deals massive damage and its attacks inflict a wither effect. Unbreakable."
+    ],
+    "creativeTab": {
+      "value": "CUSTOM:Godstrade"
+    },
+    "toolType": "Sword",
+    "harvestLevel": 10,
+    "efficiency": 8.0,
+    "attackSpeed": 0.8,
+    "enchantability": 0,
+    "damageVsEntity": 76.0,
+    "usageCount": 0,
+    "blocksAffected": [],
+    "hasGlow": false,
+    "repairItems": [],
+    "immuneToFire": true,
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onEntityHitWith": {
+      "name": "BedrockSwordLivingEntityIsHitWithTool"
+    }
+  }
+}

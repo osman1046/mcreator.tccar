@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:amethyst_cluster"
+    },
+    "1": {
+      "item": "tccar:sari_kristal"
+    },
+    "2": {
+      "item": "minecraft:amethyst_cluster"
+    },
+    "3": {
+      "item": "minecraft:amethyst_cluster"
+    },
+    "4": {
+      "item": "tccar:sari_kristal"
+    },
+    "5": {
+      "item": "minecraft:amethyst_cluster"
+    },
+    "7": {
+      "item": "tccar:iron_stick"
+    }
+  },
+  "result": {
+    "item": "tccar:crystal_sword",
+    "count": 1
+  }
+}

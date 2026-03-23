@@ -1,0 +1,39 @@
+{
+  "_fv": 39,
+  "_type": "rangeditem",
+  "definition": {
+    "renderType": 0,
+    "texture": "crystal_staff",
+    "customModelName": "Normal",
+    "name": "Crystal_Staff",
+    "specialInfo": [
+      "Ranged magic staff. High attack damage"
+    ],
+    "creativeTab": {
+      "value": "CUSTOM:Godstrade"
+    },
+    "stackSize": 1,
+    "ammoItem": {
+      "value": ""
+    },
+    "shootConstantly": false,
+    "usageCount": 227,
+    "actionSound": {
+      "value": "entity.arrow.shoot"
+    },
+    "hasGlow": true,
+    "animation": "spear",
+    "enableMeleeDamage": false,
+    "damageVsEntity": 0.0,
+    "bulletPower": 0.8,
+    "bulletDamage": 8.0,
+    "bulletKnockback": 2,
+    "bulletParticles": false,
+    "bulletIgnitesFire": true,
+    "bulletItemTexture": {
+      "value": "CUSTOM:Sj"
+    },
+    "bulletModel": "Default",
+    "customBulletModelTexture": ""
+  }
+}

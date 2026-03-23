@@ -1,0 +1,46 @@
+{
+  "_fv": 39,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 1,
+    "group": "",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": ""
+      },
+      {
+        "value": "Blocks.BEDROCK"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "Blocks.BEDROCK"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "Blocks.BEDROCK"
+      },
+      {
+        "value": "CUSTOM:IronStick"
+      },
+      {
+        "value": "Blocks.BEDROCK"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:BedrockSword"
+    },
+    "name": "bedrock_swordr",
+    "namespace": "mod"
+  }
+}

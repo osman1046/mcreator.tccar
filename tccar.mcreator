@@ -1,0 +1,727 @@
+{
+  "mod_elements": [
+    {
+      "name": "GladiusLivingEntityIsHitWithTool",
+      "type": "procedure",
+      "sortid": 11,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gladius_living_entity_is_hit_with_tool",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/procedures/GladiusLivingEntityIsHitWithToolProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Gladius",
+      "type": "tool",
+      "sortid": 5,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gladius",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/item/GladiusItem.java",
+          "src/main/resources/assets/tccar/models/item/gladius.json"
+        ]
+      }
+    },
+    {
+      "name": "Bedrock",
+      "type": "recipe",
+      "sortid": 12,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bedrock",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/tccar/recipes/bedrock.json"
+        ]
+      }
+    },
+    {
+      "name": "BedrockSword",
+      "type": "tool",
+      "sortid": 7,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bedrock_sword",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/item/BedrockSwordItem.java",
+          "src/main/resources/assets/tccar/models/item/bedrock_sword.json"
+        ]
+      }
+    },
+    {
+      "name": "BedrockSwordr",
+      "type": "recipe",
+      "sortid": 13,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bedrock_swordr",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/tccar/recipes/bedrock_swordr.json"
+        ]
+      }
+    },
+    {
+      "name": "Gladiusr",
+      "type": "recipe",
+      "sortid": 14,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gladiusr",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/tccar/recipes/gladiusr.json"
+        ]
+      }
+    },
+    {
+      "name": "SariKristal",
+      "type": "item",
+      "sortid": 1,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sari_kristal",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/item/SariKristalItem.java",
+          "src/main/resources/assets/tccar/models/item/sari_kristal.json"
+        ]
+      }
+    },
+    {
+      "name": "SariKristalPlayerFinishesUsingItem",
+      "type": "procedure",
+      "sortid": 15,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sari_kristal_player_finishes_using_item",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/procedures/SariKristalPlayerFinishesUsingItemProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "KutsalTas",
+      "type": "item",
+      "sortid": 3,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kutsal_tas",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/item/KutsalTasItem.java",
+          "src/main/resources/assets/tccar/models/item/kutsal_tas.json"
+        ]
+      }
+    },
+    {
+      "name": "Asd",
+      "type": "recipe",
+      "sortid": 16,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "asd",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/tccar/recipes/asd.json"
+        ]
+      }
+    },
+    {
+      "name": "BedrockSwordLivingEntityIsHitWithTool",
+      "type": "procedure",
+      "sortid": 17,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bedrock_sword_living_entity_is_hit_with_tool",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/procedures/BedrockSwordLivingEntityIsHitWithToolProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "VampiricSwordLivingEntityIsHitWithTool",
+      "type": "procedure",
+      "sortid": 18,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vampiric_sword_living_entity_is_hit_with_tool",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/procedures/VampiricSwordLivingEntityIsHitWithToolProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ]
+      }
+    },
+    {
+      "name": "VampiricSword",
+      "type": "tool",
+      "sortid": 6,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vampiric_sword",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/item/VampiricSwordItem.java",
+          "src/main/resources/assets/tccar/models/item/vampiric_sword.json"
+        ]
+      }
+    },
+    {
+      "name": "BloodBottle",
+      "type": "item",
+      "sortid": 4,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blood_bottle",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/item/BloodBottleItem.java",
+          "src/main/resources/assets/tccar/models/item/blood_bottle.json"
+        ]
+      }
+    },
+    {
+      "name": "VampiricSwordR",
+      "type": "recipe",
+      "sortid": 19,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vampiric_sword_r",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/tccar/recipes/vampiric_sword_r.json"
+        ]
+      }
+    },
+    {
+      "name": "IronStick",
+      "type": "item",
+      "sortid": 2,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "iron_stick",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/item/IronStickItem.java",
+          "src/main/resources/assets/tccar/models/item/iron_stick.json"
+        ]
+      }
+    },
+    {
+      "name": "IronStickR",
+      "type": "recipe",
+      "sortid": 20,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "iron_stick_r",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/tccar/recipes/iron_stick_r.json"
+        ]
+      }
+    },
+    {
+      "name": "LootPig",
+      "type": "loottable",
+      "sortid": 21,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "loot_pig",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft/loot_tables/entities/iron_golem.json"
+        ]
+      }
+    },
+    {
+      "name": "Bleeding",
+      "type": "enchantment",
+      "sortid": 22,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "strong_arm",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/enchantment/BleedingEnchantment.java"
+        ]
+      }
+    },
+    {
+      "name": "BleedOnEffectActiveTick",
+      "type": "procedure",
+      "sortid": 23,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bleed_on_effect_active_tick",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/procedures/BleedOnEffectActiveTickProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Bleed",
+      "type": "potioneffect",
+      "sortid": 24,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bleed",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/potion/BleedMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "Bleedingpro",
+      "type": "procedure",
+      "sortid": 25,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bleedingpro",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/procedures/BleedingproProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Club",
+      "type": "tool",
+      "sortid": 8,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "club",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/tccar/models/item/club.json",
+          "src/main/java/net/mcreator/tccar/item/ClubItem.java"
+        ]
+      }
+    },
+    {
+      "name": "ClubLivingEntityIsHitWithTool",
+      "type": "procedure",
+      "sortid": 26,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "club_living_entity_is_hit_with_tool",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/procedures/ClubLivingEntityIsHitWithToolProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "VampiricSwordRightclicked",
+      "type": "procedure",
+      "sortid": 27,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vampiric_sword_rightclicked",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/procedures/VampiricSwordRightclickedProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PlainDweller",
+      "type": "livingentity",
+      "sortid": 10,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plain_dweller",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/entity/PlainDwellerEntity.java",
+          "src/main/resources/assets/tccar/models/item/plain_dweller_spawn_egg.json",
+          "src/main/java/net/mcreator/tccar/client/renderer/PlainDwellerRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "GodModeOnEffectActiveTick",
+      "type": "procedure",
+      "sortid": 28,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "god_mode_on_effect_active_tick",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/procedures/GodModeOnEffectActiveTickProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GodMode",
+      "type": "potioneffect",
+      "sortid": 29,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "god_mode",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/potion/GodModeMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "Das",
+      "type": "recipe",
+      "sortid": 30,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "das",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/tccar/recipes/das.json"
+        ]
+      }
+    },
+    {
+      "name": "Diamond",
+      "type": "loottable",
+      "sortid": 31,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "diamond",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft/loot_tables/blocks/diamond_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "CrystalSword",
+      "type": "tool",
+      "sortid": 9,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystal_sword",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/item/CrystalSwordItem.java",
+          "src/main/resources/assets/tccar/models/item/crystal_sword.json"
+        ]
+      }
+    },
+    {
+      "name": "Asddsa",
+      "type": "recipe",
+      "sortid": 32,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "asddsa",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/tccar/recipes/crafting_table.json"
+        ]
+      }
+    },
+    {
+      "name": "Godstrade",
+      "type": "tab",
+      "sortid": 33,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "godstrade",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Icon",
+      "type": "item",
+      "sortid": 34,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "icon",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/item/IconItem.java",
+          "src/main/resources/assets/tccar/models/item/icon.json"
+        ]
+      }
+    },
+    {
+      "name": "TheVoidPlayerLeavesDimension",
+      "type": "procedure",
+      "sortid": 35,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "the_void_player_leaves_dimension",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/procedures/TheVoidPlayerLeavesDimensionProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Voidsand",
+      "type": "block",
+      "sortid": 36,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "voidsand",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/tccar/models/block/voidsand.json",
+          "src/main/resources/assets/tccar/models/item/voidsand.json",
+          "src/main/resources/assets/tccar/blockstates/voidsand.json",
+          "src/main/java/net/mcreator/tccar/block/VoidsandBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "VoidBiome",
+      "type": "biome",
+      "sortid": 39,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "void_biome",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/world/biome/VoidBiomeBiome.java"
+        ]
+      }
+    },
+    {
+      "name": "TheVoid",
+      "type": "dimension",
+      "sortid": 37,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "the_void",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/tccar/dimension_type/the_void.json",
+          "src/main/resources/data/tccar/dimension/the_void.json",
+          "src/main/resources/assets/tccar/models/block/the_void_portal_ns.json",
+          "src/main/java/net/mcreator/tccar/world/teleporter/TheVoidPortalShape.java",
+          "src/main/resources/assets/tccar/blockstates/the_void_portal.json",
+          "src/main/resources/assets/tccar/models/item/the_void.json",
+          "src/main/java/net/mcreator/tccar/world/dimension/TheVoidDimension.java",
+          "src/main/resources/assets/tccar/models/block/the_void_portal_ew.json",
+          "src/main/java/net/mcreator/tccar/world/teleporter/TheVoidTeleporter.java",
+          "src/main/java/net/mcreator/tccar/block/TheVoidPortalBlock.java",
+          "src/main/java/net/mcreator/tccar/item/TheVoidItem.java"
+        ]
+      }
+    },
+    {
+      "name": "WhispersForest",
+      "type": "biome",
+      "sortid": 38,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "whispers_forest",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/world/biome/WhispersForestBiome.java",
+          "src/main/java/net/mcreator/tccar/world/features/treedecorators/WhispersForestLeaveDecorator.java",
+          "src/main/java/net/mcreator/tccar/world/features/treedecorators/WhispersForestTrunkDecorator.java"
+        ]
+      }
+    },
+    {
+      "name": "Sj",
+      "type": "item",
+      "sortid": 40,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sj",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/item/SjItem.java",
+          "src/main/resources/assets/tccar/models/item/sj.json"
+        ]
+      }
+    },
+    {
+      "name": "S",
+      "type": "rangeditem",
+      "sortid": 41,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "s",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/item/SItem.java",
+          "src/main/java/net/mcreator/tccar/entity/SEntity.java",
+          "src/main/resources/assets/tccar/models/item/s.json"
+        ]
+      }
+    },
+    {
+      "name": "NetherStarArmor",
+      "type": "armor",
+      "sortid": 42,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nether_star_armor",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/tccar/item/NetherStarArmorItem.java",
+          "src/main/resources/assets/tccar/models/item/nether_star_armor_boots.json",
+          "src/main/resources/assets/tccar/models/item/nether_star_armor_chestplate.json",
+          "src/main/resources/assets/tccar/models/item/nether_star_armor_leggings.json",
+          "src/main/resources/assets/tccar/models/item/nether_star_armor_helmet.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [
+    {
+      "name": "void_portal_opening",
+      "files": [
+        "void.ogg"
+      ],
+      "category": "ambient",
+      "subtitle": "-Void opening-"
+    },
+    {
+      "name": "dark_music",
+      "files": [
+        "freesound_community-mystery-and-thriller-music-7070"
+      ],
+      "category": "music",
+      "subtitle": ""
+    }
+  ],
+  "language_map": {
+    "en_us": {
+      "biome.tccar.void_biome": "Void Biome",
+      "item.tccar.club": "Club",
+      "item.tccar.crystal_sword": "Crystal Sword",
+      "item.tccar.bedrock_sword": "Bedrock Sword",
+      "item.tccar.blood_bottle": "Blood Bottle",
+      "item.tccar.icon": "Icon",
+      "effect.tccar.god_mode": "God Mode",
+      "item.tccar.the_void": "The Void Portal Igniter",
+      "item.tccar.sj": "Sj",
+      "item.tccar.vampiric_sword": "Vampiric Sword",
+      "biome.tccar.whispers_forest": "Whispers Forest",
+      "item.tccar.iron_stick": "Iron Stick",
+      "block.tccar.voidsand": "Void Sand",
+      "entity.tccar.plain_dweller": "Plain Dweller",
+      "item.tccar.s": "Crystal_Staff",
+      "effect.tccar.bleed": "Bleeding",
+      "item.tccar.gladius": "Gladius",
+      "item.tccar.nether_star_armor_leggings": "Nether Star Leggings",
+      "item.tccar.nether_star_armor_boots": "Nether Star Boots",
+      "enchantment.tccar.strong_arm": "Strong Arm",
+      "subtitles.void_portal_opening": "-Void opening-",
+      "itemGroup.tabgodstrade": "God\u0027s Trade",
+      "item.tccar.kutsal_tas": "Divine Stone",
+      "item.tccar.nether_star_armor_helmet": "Nether Star Helmet",
+      "subtitles.dark_music": "",
+      "item.tccar.sari_kristal": "Yellow Crystal",
+      "item.tccar.plain_dweller_spawn_egg": "Plain Dweller Spawn Egg",
+      "item.tccar.nether_star_armor_chestplate": "Nether Star Body"
+    }
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "tccar",
+    "modName": "Tüccar",
+    "version": "1.0.0",
+    "author": "Muhammet Ali Yahşi, MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Academic Free License v3.0",
+    "disableForgeVersionCheck": true,
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.18.2",
+    "modElementsPackage": "net.mcreator.tccar",
+    "lockBaseModFiles": false
+  },
+  "mcreatorVersion": 202300110610
+}

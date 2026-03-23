@@ -1,0 +1,32 @@
+{
+  "_fv": 39,
+  "_type": "tool",
+  "definition": {
+    "renderType": 0,
+    "texture": "v_sword",
+    "customModelName": "Normal",
+    "name": "Vampiric Sword",
+    "specialInfo": [
+      "The hits will restore your health."
+    ],
+    "creativeTab": {
+      "value": "CUSTOM:Godstrade"
+    },
+    "toolType": "Sword",
+    "harvestLevel": 2,
+    "efficiency": 8.0,
+    "attackSpeed": 1.2,
+    "enchantability": 9,
+    "damageVsEntity": 7.0,
+    "usageCount": 1700,
+    "blocksAffected": [],
+    "hasGlow": false,
+    "repairItems": [],
+    "immuneToFire": true,
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onRightClickedInAir": {
+      "name": "VampiricSwordRightclicked"
+    }
+  }
+}

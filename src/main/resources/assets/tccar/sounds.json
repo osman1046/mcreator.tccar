@@ -1,0 +1,21 @@
+{
+  "void_portal_opening": {
+    "category": "ambient",
+    "subtitle": "subtitles.void_portal_opening",
+    "sounds": [
+      {
+        "name": "tccar:void.ogg",
+        "stream": false
+      }
+    ]
+  },
+  "dark_music": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "tccar:freesound_community-mystery-and-thriller-music-7070",
+        "stream": true
+      }
+    ]
+  }
+}

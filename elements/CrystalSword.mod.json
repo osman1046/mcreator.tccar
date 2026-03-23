@@ -1,0 +1,29 @@
+{
+  "_fv": 39,
+  "_type": "tool",
+  "definition": {
+    "renderType": 0,
+    "texture": "asdd",
+    "customModelName": "Normal",
+    "name": "Crystal Sword",
+    "specialInfo": [
+      "It deals high damage but breaks easily."
+    ],
+    "creativeTab": {
+      "value": "CUSTOM:Godstrade"
+    },
+    "toolType": "Sword",
+    "harvestLevel": 3,
+    "efficiency": 20.0,
+    "attackSpeed": 1.9000000000000001,
+    "enchantability": 28,
+    "damageVsEntity": 13.0,
+    "usageCount": 27,
+    "blocksAffected": [],
+    "hasGlow": false,
+    "repairItems": [],
+    "immuneToFire": false,
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false
+  }
+}

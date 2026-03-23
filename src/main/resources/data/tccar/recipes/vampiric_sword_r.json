@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01 ",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "0": {
+      "item": "tccar:blood_bottle"
+    },
+    "1": {
+      "item": "minecraft:obsidian"
+    },
+    "3": {
+      "item": "minecraft:crying_obsidian"
+    },
+    "4": {
+      "item": "tccar:kutsal_tas"
+    },
+    "5": {
+      "item": "minecraft:crying_obsidian"
+    },
+    "7": {
+      "item": "tccar:iron_stick"
+    }
+  },
+  "result": {
+    "item": "tccar:vampiric_sword",
+    "count": 1
+  }
+}

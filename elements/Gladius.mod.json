@@ -1,0 +1,32 @@
+{
+  "_fv": 39,
+  "_type": "tool",
+  "definition": {
+    "renderType": 0,
+    "texture": "gladius",
+    "customModelName": "Normal",
+    "name": "Gladius",
+    "specialInfo": [
+      "It provides a protective effect against attacks."
+    ],
+    "creativeTab": {
+      "value": "CUSTOM:Godstrade"
+    },
+    "toolType": "Sword",
+    "harvestLevel": 2,
+    "efficiency": 13.0,
+    "attackSpeed": 1.7000000000000002,
+    "enchantability": 25,
+    "damageVsEntity": 6.5,
+    "usageCount": 1300,
+    "blocksAffected": [],
+    "hasGlow": false,
+    "repairItems": [],
+    "immuneToFire": false,
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onEntityHitWith": {
+      "name": "GladiusLivingEntityIsHitWithTool"
+    }
+  }
+}
